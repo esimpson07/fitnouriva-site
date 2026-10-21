@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fitnouriva</title>
-<meta name="description" content="Fitnouriva logs your workouts and your food, reads your watch through Health Connect, and ties it all into one calorie budget that checks itself against your scale. For Android.">
+<meta name="description" content="Log your workouts and meals, connect your watch through Health Connect, and get one daily calorie budget that checks itself against your scale. For Android.">
 <meta name="theme-color" content="#12151C">
 <link rel="icon" type="image/svg+xml" href="images/fitnouriva-icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -169,7 +169,6 @@ section.block{padding-block:clamp(72px,10vw,128px)}
 
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,2vw,24px);align-items:end}
 .duo figure,.trio figure{margin:0;filter:drop-shadow(0 24px 40px rgba(0,0,0,.5))}
-.duo figure:nth-child(2){transform:translateY(-8%)}
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(6px,1.5vw,18px);align-items:end}
 .trio figure:nth-child(2){transform:translateY(-6%)}
 figcaption{margin-top:6px;text-align:center;color:var(--faint);font:400 12.5px/1.3 var(--mono)}
@@ -197,6 +196,10 @@ figcaption{margin-top:6px;text-align:center;color:var(--faint);font:400 12.5px/1
 .equation code{display:block;font:400 clamp(15px,1.7vw,19px)/1.6 var(--mono);white-space:nowrap}
 .equation .k{color:var(--amber)} .equation .s{color:var(--teal)}
 .equation p{margin-top:10px;color:var(--faint);font-size:13.5px}
+@media (max-width:560px){
+  .equation code{white-space:normal}
+  .equation code span{white-space:nowrap}
+}
 .rules{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);border-radius:var(--r);overflow:hidden}
 .rules div{background:var(--ink-2);padding:18px 20px;display:grid;gap:6px}
 .rules .num{font-size:24px;font-weight:700;color:var(--teal)}
@@ -235,9 +238,12 @@ figcaption{margin-top:6px;text-align:center;color:var(--faint);font:400 12.5px/1
 /* Pricing */
 .pricing{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:start}
 .plans{display:grid;gap:14px}
-.plan{background:var(--surface);border:1px solid rgba(58,220,184,.45);border-radius:var(--r);padding:24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.plan h3{font:600 18px/1.2 var(--body)}
+.plan{background:var(--surface);border:1px solid rgba(58,220,184,.45);border-radius:var(--r);padding:20px 24px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px;min-height:88px}
+.plan h3{font:600 18px/1.2 var(--body);display:flex;align-items:center;flex-wrap:wrap;gap:8px}
 .plan p{color:var(--muted);font-size:14.5px;margin-top:4px}
+.plan .badge{margin-left:0;vertical-align:0}
+.plan-list{display:grid;grid-auto-rows:1fr;gap:14px}   /* every plan card matches the tallest */
+@media (max-width:420px){.plan{padding:18px}}
 .price{font:700 clamp(28px,3vw,36px)/1 var(--mono);letter-spacing:-.03em;white-space:nowrap}
 .price small{font:400 14px var(--body);color:var(--muted);letter-spacing:0;margin-left:4px}
 .badge{display:inline-block;margin-left:8px;padding:4px 8px;border-radius:6px;background:rgba(58,220,184,.14);color:var(--teal);font:700 11px/1 var(--mono);letter-spacing:.04em;text-transform:uppercase;vertical-align:2px}
@@ -315,8 +321,8 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
 
   <div class="wrap">
     <div>
-      <h1>Everything you <span class="split-t">train</span>, <span class="split-a">eat</span>, and measure, in one app.</h1>
-      <p class="lede">Fitnouriva logs your lifts and your meals, reads your watch through Health Connect, and turns all three into one daily calorie budget. Then it checks that budget against your scale and corrects itself.</p>
+      <h1>Track what you <span class="split-t">train</span>, <span class="split-a">eat</span> and measure in one app.</h1>
+      <p class="lede">Log your workouts and your meals. Connect your watch through Health Connect. Fitnouriva puts all of it into one daily calorie budget. Then it compares that budget with your scale, and adjusts it if they do not agree.</p>
       <div class="hero-cta">
         <a class="btn btn-play js-play" href="#pricing" aria-label="Get it on Google Play">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .6.7 1 1.2.7l15.6-9.2c.5-.3.5-1.1 0-1.4L5.2 2.1C4.7 1.8 4 2.2 4 2.8z" fill="currentColor"/></svg>
@@ -324,7 +330,7 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
         </a>
         <a class="btn btn-ghost" href="#calibration">How the budget works</a>
       </div>
-      <p class="hero-note">30 days free, then <span class="num">$4.99</span>/month. No ads. Cancel in Google Play any time.</p>
+      <p class="hero-note">Free for 7 days, then from <span class="num">$1.99</span> a week. No ads. Cancel in Google Play at any time.</p>
     </div>
 
     <div class="phones">
@@ -340,9 +346,9 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
   <div class="wrap">
     <ul>
       <li><span class="num teal">2.1M</span><span>foods you can search and log</span></li>
-      <li><span class="num amber">115</span><span>dishes it recognises on-device</span></li>
-      <li><span class="num">14</span><span>days of weigh-ins to calibrate</span></li>
-      <li><span class="num">0</span><span>ads shown and no data sold</span></li>
+      <li><span class="num amber">75</span><span>exercises ready to log</span></li>
+      <li><span class="num">14</span><span>days of weigh-ins before calibration starts</span></li>
+      <li><span class="num">0</span><span>ads, and no data sold</span></li>
     </ul>
   </div>
 </div>
@@ -351,26 +357,26 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
 <section class="block" id="how">
   <div class="wrap">
     <div class="head">
-      <span class="eyebrow">How it fits together</span>
-      <h2>Three apps' worth of logging, feeding one number.</h2>
-      <p class="lede">Most people track workouts in one app, food in another, and let their watch count the rest. Fitnouriva reads all three into a single energy ledger, so the calorie budget on your home screen reflects the whole day.</p>
+      <span class="eyebrow">How it works</span>
+      <h2>Three logs. One number.</h2>
+      <p class="lede">Many people use one app for workouts, a different app for food, and a watch for steps. Fitnouriva puts all three in one place. The calorie budget on your home screen includes your full day.</p>
     </div>
 
     <div class="loop">
       <div class="node">
         <span class="tag teal">Train</span>
         <h3>Your workouts</h3>
-        <p>Sets logged as you lift them, each workout priced from the real work in its reps.</p>
+        <p>Log each set when you do it. The app calculates the calories from your sets and reps.</p>
       </div>
       <div class="node">
         <span class="tag amber">Eat</span>
         <h3>Your meals</h3>
-        <p>Food logged by search, barcode, a photo of the label, or a photo of the plate.</p>
+        <p>Log food by search, barcode, a photo of the label, or a photo of your plate.</p>
       </div>
       <div class="node">
         <span class="tag" style="color:var(--text)">Measure</span>
         <h3>Your watch</h3>
-        <p>Steps, heart rate and calories from Health Connect, counted once across devices.</p>
+        <p>Steps, heart rate and calories come from Health Connect. Each one is counted only once.</p>
       </div>
       <div class="arrow" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -378,7 +384,7 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
       <div class="node result">
         <span class="tag teal">Your budget</span>
         <h3>1,542 kcal left</h3>
-        <p>Priced against the whole day, so a deficit set at breakfast still holds at dinner.</p>
+        <p>The budget uses an estimate of your full day. A target that is correct at breakfast is still correct at dinner.</p>
       </div>
     </div>
   </div>
@@ -389,19 +395,19 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
   <div class="wrap feature">
     <div class="copy">
       <span class="label teal">Train</span>
-      <h2>Log sets as you lift them.</h2>
-      <p class="lede">A live logger built for the gym floor. Last session's numbers are waiting, the rest timer keeps running when your screen is off, and every set is timestamped so you can see how you pace a workout.</p>
+      <h2>Log sets as you lift.</h2>
+      <p class="lede">The logger is made for use at the gym. It shows your numbers from last time. The rest timer continues when your screen is off. Each set gets a time stamp, so you can see how long you rest.</p>
       <ul class="points">
-        <li><b>Rest timer</b><span>Pinned above your sets. Vibrates when rest ends and survives backgrounding.</span></li>
-        <li><b>Last time</b><span>Your previous weight and reps pre-filled, with 2.5 kg or 5 lb steppers.</span></li>
-        <li><b>Any movement</b><span>Weight × reps, bodyweight, timed, or distance with pace. Pull-ups can be weighted or assisted.</span></li>
-        <li><b>Progress</b><span>Top set, estimated 1RM and volume per lift, over 30 days to a year.</span></li>
-        <li><b>Routines</b><span>Save a finished workout as a routine and start from it next time.</span></li>
+        <li><b>Rest timer</b><span>Stays above your sets. Your phone vibrates when your rest ends.</span></li>
+        <li><b>Last time</b><span>Fills in your last weight and reps. Change them in steps of 2.5 kg or 5 lb.</span></li>
+        <li><b>Any movement</b><span>Weight and reps, bodyweight, time, or distance and pace. Add weight to pull-ups, or use assistance.</span></li>
+        <li><b>Progress</b><span>See your top set, estimated 1RM and volume for each lift, from 30 days to 1 year.</span></li>
+        <li><b>Routines</b><span>Save a workout as a routine. Edit it, and start from it next time.</span></li>
       </ul>
     </div>
     <div class="duo">
-      <figure><img src="images/12-workout-summary-phone.png" alt="Workout summary with duration, volume, burn and rest taken per set" width="1660" height="3320" loading="lazy"><figcaption>Workout summary</figcaption></figure>
-      <figure><img src="images/09-bench-press-90-to-225-phone.png" alt="Bench press progress chart climbing from 90 to 225 lb" width="1660" height="3320" loading="lazy"><figcaption>Bench progress</figcaption></figure>
+      <figure><img src="images/12-workout-summary-phone.png" alt="Workout summary with duration, volume, calories and rest per set" width="1660" height="3320" loading="lazy"><figcaption>Workout summary</figcaption></figure>
+      <figure><img src="images/09-bench-press-90-to-225-phone.png" alt="Bench press chart that goes up from 90 to 225 lb" width="1660" height="3320" loading="lazy"><figcaption>Bench progress</figcaption></figure>
     </div>
   </div>
 </section>
@@ -412,17 +418,17 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
     <div class="copy">
       <span class="label amber">Eat</span>
       <h2>Four ways to log a meal.</h2>
-      <p class="lede">Your diary shows each meal, your macros against target, and the same calorie budget as the home screen, so the two never disagree.</p>
+      <p class="lede">The diary shows each meal and your macros against your targets. It shows the same calorie budget as the home screen.</p>
       <div class="ways">
-        <div class="way"><span class="num">2.1M</span><h3>Search</h3><p>A cloud food catalogue, with recents and favourites first.</p></div>
-        <div class="way"><span class="num">1 scan</span><h3>Barcode</h3><p>Point your camera at a package and the food opens.</p></div>
-        <div class="way"><span class="num">30</span><h3>Label</h3><p>Photograph the label and check the fields it reads.</p></div>
-        <div class="way"><span class="num">115</span><h3>Photo</h3><p>An on-device model names the dish on your plate.</p></div>
+        <div class="way"><span class="num">2.1M</span><h3>Search</h3><p>Search a large food database. Your recent foods and favorites show first.</p></div>
+        <div class="way"><span class="num">1 scan</span><h3>Barcode</h3><p>Point your camera at the barcode, and the food opens.</p></div>
+        <div class="way"><span class="num">30 fields</span><h3>Label</h3><p>Take a photo of the nutrition label. Check the values it reads.</p></div>
+        <div class="way"><span class="num">1 photo</span><h3>Plate</h3><p>Take a photo of your plate. The app estimates the food, its weight and its calories.</p></div>
       </div>
     </div>
     <div class="trio">
-      <figure><img src="images/19-food-search-phone.png" alt="Food search results for Greek yogurt" width="1660" height="3320" loading="lazy"><figcaption>Search</figcaption></figure>
-      <figure><img src="images/20-food-detail-phone.png" alt="Food detail with portion slider, energy and macros" width="1660" height="3320" loading="lazy"><figcaption>Portion</figcaption></figure>
+      <figure><img src="images/19-food-search-phone.png" alt="Search results for Greek yogurt" width="1660" height="3320" loading="lazy"><figcaption>Search</figcaption></figure>
+      <figure><img src="images/20-food-detail-phone.png" alt="Food detail with a portion slider, calories and macros" width="1660" height="3320" loading="lazy"><figcaption>Portion</figcaption></figure>
       <figure><img src="images/05-calories-in-and-out-phone.png" alt="Calories in and out over 30 days" width="1660" height="3320" loading="lazy"><figcaption>In and out</figcaption></figure>
     </div>
   </div>
@@ -433,19 +439,19 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
   <div class="wrap feature">
     <div class="copy">
       <span class="label" style="color:var(--text)">Measure</span>
-      <h2>Your watch's numbers, read carefully.</h2>
-      <p class="lede">Fitnouriva reads steps, heart rate and calories through Health Connect, from whichever watch or phone you already use.</p>
+      <h2>Your watch data, read correctly.</h2>
+      <p class="lede">Fitnouriva reads steps, heart rate and calories through Health Connect. Use the watch or phone that you already have.</p>
       <ul class="points">
-        <li><b>No double counting</b><span>A phone and a watch that both counted your steps are read once, from the fuller source.</span></li>
-        <li><b>Honest heart rate</b><span>Peaks come from 5-minute averages, so one sensor spike doesn't become your max. Gaps stay gaps.</span></li>
-        <li><b>Where it went</b><span>Burn split into resting, workouts, steps and other, and never more than your watch measured.</span></li>
-        <li><b>Five zones</b><span>Time in each heart-rate zone plus resting, for any day.</span></li>
+        <li><b>No double counting</b><span>If your phone and your watch both count your steps, the app uses only one of them.</span></li>
+        <li><b>Accurate heart rate</b><span>Peaks come from 5-minute averages, so one bad sensor reading does not set your max. Missing data shows as a gap.</span></li>
+        <li><b>Where it went</b><span>Your burn is split into resting, workouts, steps and other. The total is never more than your watch measured.</span></li>
+        <li><b>Five zones</b><span>See your time in each heart rate zone, and at rest, for any day.</span></li>
       </ul>
     </div>
     <div class="trio">
-      <figure><img src="images/06-burn-breakdown-phone.png" alt="Burned calories donut split into BMR, workouts, steps and other" width="1660" height="3320" loading="lazy"><figcaption>Burn breakdown</figcaption></figure>
-      <figure><img src="images/08-heart-rate-zones-phone.png" alt="Heart rate through the day and time in each zone" width="1660" height="3320" loading="lazy"><figcaption>Heart rate</figcaption></figure>
-      <figure><img src="images/07-steps-by-hour-phone.png" alt="Steps by hour with night, morning, afternoon and evening split" width="1660" height="3320" loading="lazy"><figcaption>Steps by hour</figcaption></figure>
+      <figure><img src="images/06-burn-breakdown-phone.png" alt="Calories burned, split into BMR, workouts, steps and other" width="1660" height="3320" loading="lazy"><figcaption>Burn breakdown</figcaption></figure>
+      <figure><img src="images/08-heart-rate-zones-phone.png" alt="Heart rate during the day and time in each zone" width="1660" height="3320" loading="lazy"><figcaption>Heart rate</figcaption></figure>
+      <figure><img src="images/07-steps-by-hour-phone.png" alt="Steps by hour, split into night, morning, afternoon and evening" width="1660" height="3320" loading="lazy"><figcaption>Steps by hour</figcaption></figure>
     </div>
   </div>
 </section>
@@ -454,22 +460,22 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
 <section class="block" id="calibration">
   <div class="wrap">
     <div class="calib">
-      <figure><img src="images/03-weight-1-year-estimated-vs-actual-phone.png" alt="One year of weigh-ins plotted against the weight the calorie ledger predicted, with a calibration card" width="1660" height="3320" loading="lazy"></figure>
+      <figure><img src="images/03-weight-1-year-estimated-vs-actual-phone.png" alt="One year of weigh-ins compared with the predicted weight, with a calibration card" width="1660" height="3320" loading="lazy"></figure>
       <div style="display:grid;gap:24px">
         <span class="label teal">Calibration</span>
-        <h2 style="font-size:clamp(34px,4.4vw,54px)">The app checks its own math against your scale.</h2>
-        <p class="lede">Every calorie burn figure is an estimate. Fitnouriva plots your real weigh-ins against the weight its ledger predicted. When they drift apart, it adjusts your burn estimate to match your body.</p>
+        <h2 style="font-size:clamp(34px,4.4vw,54px)">The app checks its math against your scale.</h2>
+        <p class="lede">All calorie burn numbers are estimates. Fitnouriva compares your weigh-ins with the weight it predicted. If they do not agree, it adjusts your burn estimate to match your body.</p>
         <div class="equation" role="group" aria-label="Calibration equation">
           <code><span class="s">Δweight</span> × <span class="k">7,700 kcal/kg</span> = intake − <span class="s">scale</span> × burn</code>
-          <p>Solved for <span class="teal">scale</span> over a rolling four-week window, then applied to every screen at once.</p>
+          <p>The app solves for <span class="teal">scale</span> over the last four weeks. Then it uses the result on all screens.</p>
         </div>
         <div class="rules">
-          <div><span class="num">3+</span><p>weigh-ins over two weeks before anything changes</p></div>
-          <div><span class="num">80%</span><p>of those days need food logged for it to run</p></div>
-          <div><span class="num">±25%</span><p>maximum correction, phased in over four weeks</p></div>
-          <div><span class="num">7d+</span><p>slopes only, so one salty dinner won't move it</p></div>
+          <div><span class="num">3+</span><p>weigh-ins over two weeks before it starts</p></div>
+          <div><span class="num">80%</span><p>of those days must have food logged</p></div>
+          <div><span class="num">−20/+25%</span><p>largest change allowed. It phases in over four weeks.</p></div>
+          <div><span class="num">7d+</span><p>between compared weigh-ins, so one salty dinner does not change it</p></div>
         </div>
-        <p class="fine">The correction can't tell a logging slip from a burn error, and water weight doesn't follow 7,700 kcal/kg. It works best with steady logging.</p>
+        <p class="fine">The app cannot tell a logging error from a burn error. Water weight does not follow 7,700 kcal/kg. For the best result, log your food every day.</p>
       </div>
     </div>
   </div>
@@ -480,7 +486,7 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
   <div class="wrap gallery-head">
     <div class="head" style="margin:0">
       <span class="eyebrow">Screens</span>
-      <h2>A closer look.</h2>
+      <h2>More screens.</h2>
     </div>
     <div class="gallery-ctrl">
       <button type="button" id="gal-prev" aria-label="Scroll screens left"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
@@ -492,8 +498,8 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
       <figure><img src="images/21-paywall-intro-phone.png" alt="Welcome screen: Train, Eat, Progress, Health" width="1660" height="3320" loading="lazy"><figcaption>Welcome</figcaption></figure>
       <figure><img src="images/02-weight-30-days-phone.png" alt="Weight over 30 days" width="1660" height="3320" loading="lazy"><figcaption>Weight, 30 days</figcaption></figure>
       <figure><img src="images/04-weight-6-months-phone.png" alt="Weight over 6 months" width="1660" height="3320" loading="lazy"><figcaption>Weight, 6 months</figcaption></figure>
-      <figure><img src="images/13-workout-sets-phone.png" alt="Leg day sets list" width="1660" height="3320" loading="lazy"><figcaption>Workout sets</figcaption></figure>
-      <figure><img src="images/14-rest-pacing-phone.png" alt="Rest pacing trend across sessions" width="1660" height="3320" loading="lazy"><figcaption>Rest pacing</figcaption></figure>
+      <figure><img src="images/13-workout-sets-phone.png" alt="List of sets from a leg day" width="1660" height="3320" loading="lazy"><figcaption>Workout sets</figcaption></figure>
+      <figure><img src="images/14-rest-pacing-phone.png" alt="Rest times across workouts" width="1660" height="3320" loading="lazy"><figcaption>Rest pacing</figcaption></figure>
       <figure><img src="images/10-squat-progress-phone.png" alt="Back squat progress" width="1660" height="3320" loading="lazy"><figcaption>Squat progress</figcaption></figure>
       <figure><img src="images/11-deadlift-progress-phone.png" alt="Deadlift progress" width="1660" height="3320" loading="lazy"><figcaption>Deadlift progress</figcaption></figure>
       <figure><img src="images/16-routines-phone.png" alt="Routines list" width="1660" height="3320" loading="lazy"><figcaption>Routines</figcaption></figure>
@@ -508,38 +514,38 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
     <div class="head">
       <span class="eyebrow">Privacy</span>
       <h2>Your data stays yours.</h2>
-      <p class="lede">You pay for the app, so the app has no reason to sell you. Here is exactly what leaves your phone and when.</p>
+      <p class="lede">You pay for the app, so we do not need to sell your data. Here is what leaves your phone, and when.</p>
     </div>
     <div class="privacy">
       <div class="priv">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>
         <h3>Photos stay on your phone</h3>
-        <p>Food recognition runs on the device. The picture you take is never uploaded.</p>
+        <p>The food photo model runs on your phone. Your photos are not uploaded.</p>
       </div>
       <div class="priv">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h10M4 17h7"/><path d="M16 15l2 2 4-4"/></svg>
-        <h3>Decline and keep going</h3>
-        <p>Say no to the privacy policy and the app still works. Server features switch off.</p>
+        <h3>You can say no</h3>
+        <p>If you decline the privacy policy, the app still works. Only the online features stop.</p>
       </div>
       <div class="priv">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a5 5 0 01-.6-9.96A6 6 0 0118 9a4 4 0 01-1 9z"/><path d="M12 12v5M10 15l2 2 2-2"/></svg>
-        <h3>Backup in a sealed folder</h3>
-        <p>Drive backup lives in a hidden app-only folder, apart from your files.</p>
+        <h3>Private Drive backup</h3>
+        <p>Your backup goes to a hidden app folder in Google Drive. The app cannot see your other files.</p>
       </div>
       <div class="priv">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.2a8.8 8.8 0 11-2.6-6.2"/><path d="M12 7v5l3 2"/></svg>
-        <h3>Permissions, listed plainly</h3>
-        <p>All seven Health Connect permissions are named on one screen you can open.</p>
+        <h3>Clear permissions</h3>
+        <p>One screen lists all seven Health Connect permissions.</p>
       </div>
       <div class="priv">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
-        <h3>Export or erase anytime</h3>
-        <p>Export your whole database to a file, or delete everything on the phone.</p>
+        <h3>Export or delete at any time</h3>
+        <p>Export all your data to a file, or delete all of it from your phone.</p>
       </div>
       <div class="priv">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>
         <h3>No ads, no data sold</h3>
-        <p>No ad networks or data brokers. Google Play handles every payment.</p>
+        <p>We do not use ad networks or data brokers. Google Play handles all payments.</p>
       </div>
     </div>
   </div>
@@ -550,27 +556,34 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
   <div class="wrap pricing">
     <div style="display:grid;gap:22px">
       <span class="eyebrow">Pricing</span>
-      <h2 style="font-size:clamp(34px,4.6vw,58px)">Try everything for a month.</h2>
-      <p class="lede">One subscription unlocks every feature. Google Play handles billing, and you can read the full terms before you start.</p>
+      <h2 style="font-size:clamp(34px,4.6vw,58px)">Try it free for 7 days.</h2>
+      <p class="lede">One subscription gives you all the features. Google Play handles billing. You can read the full terms before you start.</p>
       <ul class="checks">
-        <li>A reminder three days before your trial ends.</li>
+        <li>You get a reminder three days before your trial ends.</li>
         <li>Cancel in Google Play in two taps.</li>
-        <li>If your plan lapses, you can still export or delete your data.</li>
+        <li>If your plan ends, you can still export or delete your data.</li>
       </ul>
     </div>
     <div class="plans">
       <div class="trial">
-        <span class="num">30 days</span>
-        <p style="color:var(--muted)">free to start, on either plan</p>
+        <span class="num">7 days</span>
+        <p style="color:var(--muted)">free for new subscribers, on all plans</p>
       </div>
-      <div class="plan">
-        <div><h3>Monthly</h3><p>Billed each month after your trial</p></div>
-        <span class="price">$4.99<small>/mo</small></span>
+      <div class="plan-list">
+        <div class="plan">
+          <div><h3>Weekly</h3><p>You pay each week</p></div>
+          <span class="price">$1.99<small>/wk</small></span>
+        </div>
+        <div class="plan">
+          <div><h3>Monthly</h3><p>You pay each month</p></div>
+          <span class="price">$6.99<small>/mo</small></span>
+        </div>
+        <div class="plan best">
+          <div><h3>Annual<span class="badge">Save 16%</span></h3><p>You pay each year</p></div>
+          <span class="price">$69.99<small>/yr</small></span>
+        </div>
       </div>
-      <div class="plan best">
-        <div><h3>Annual</h3><p>Twelve months for the price of ten</p></div>
-        <span class="price">$49.90<small>/yr</small></span>
-      </div>
+      <p class="fine">Prices are in US dollars. Google Play shows the price in your currency.</p>
       <a class="btn btn-play js-play" href="#pricing" style="justify-self:start;margin-top:6px" aria-label="Get it on Google Play">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .6.7 1 1.2.7l15.6-9.2c.5-.3.5-1.1 0-1.4L5.2 2.1C4.7 1.8 4 2.2 4 2.8z" fill="currentColor"/></svg>
         <span><small>GET IT ON</small><strong>Google Play</strong></span>
@@ -583,33 +596,32 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
 <section class="block" id="faq">
   <div class="wrap">
     <div class="head">
-      <span class="eyebrow">Questions</span>
-      <h2>Good to know.</h2>
+      <h2>FAQs</h2>
     </div>
     <div class="faq">
       <details>
         <summary>Do I need a smartwatch?</summary>
-        <p>No. Workouts, food and weight all work on their own. A watch or your phone's step counter adds steps, heart rate and measured burn through Health Connect, which makes the daily budget more accurate.</p>
+        <p>No. Workouts, food and weight work without a watch. A watch, or the step counter on your phone, adds steps, heart rate and calories through Health Connect. This makes your daily budget more accurate.</p>
       </details>
       <details>
-        <summary>Which phones does it run on?</summary>
-        <p>Android 8.0 and newer, installed from Google Play. There is no iPhone version.</p>
+        <summary>Which phones does it work on?</summary>
+        <p>Android 8.0 or newer. Get it from Google Play. There is no iPhone version.</p>
       </details>
       <details>
         <summary>Pounds or kilograms?</summary>
-        <p>Either. One switch in Settings changes weight, height, distance and pace together, and your history converts with it.</p>
+        <p>Both. One setting changes weight, height, distance and pace. Your history changes with it.</p>
       </details>
       <details>
-        <summary>How does the photo recognition work?</summary>
-        <p>A model on your phone suggests its top five dishes with a confidence score. You pick one, adjust the portion, and the nutrition comes from the food library. The model never invents a calorie figure, and the photo stays on your device.</p>
+        <summary>How does the plate photo work?</summary>
+        <p>Take a photo of your plate. A model on your phone estimates the food, its weight and its calories. Check the weight, and change it if necessary. The calories change with it. The photo stays on your phone.</p>
       </details>
       <details>
-        <summary>What if a barcode isn't found?</summary>
-        <p>The app takes you straight to label scanning. Photograph the nutrition label, check the fields it read, and the food is ready to log. You can choose to share it so it's reviewed and added for other people.</p>
+        <summary>What if the app cannot find a barcode?</summary>
+        <p>The app opens the label scanner. Take a photo of the nutrition label and check the values. Then you can log the food. You can also send it for review. A person checks it before other people can use it.</p>
       </details>
       <details>
         <summary>What happens to my data if I cancel?</summary>
-        <p>It stays on your phone. You can export it or delete it at any time, even after your subscription ends. If you backed up to Google Drive, you can restore it later.</p>
+        <p>Your data stays on your phone. You can export it or delete it at any time, also after your subscription ends. If you have a Google Drive backup, you can restore it later.</p>
       </details>
     </div>
   </div>
@@ -619,8 +631,8 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
 <section class="block band">
   <div class="wrap cta">
     <img src="images/fitnouriva-icon.svg" alt="Fitnouriva app icon" width="88" height="88" loading="lazy">
-    <h2>One budget for everything you do today.</h2>
-    <p class="lede" style="margin-inline:auto">Start your 30-day free trial on Google Play.</p>
+    <h2>One budget for your full day.</h2>
+    <p class="lede" style="margin-inline:auto">Start your 7-day free trial on Google Play.</p>
     <a class="btn btn-play js-play" href="#pricing" aria-label="Get it on Google Play">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .6.7 1 1.2.7l15.6-9.2c.5-.3.5-1.1 0-1.4L5.2 2.1C4.7 1.8 4 2.2 4 2.8z" fill="currentColor"/></svg>
       <span><small>GET IT ON</small><strong>Google Play</strong></span>
@@ -639,14 +651,14 @@ footer a{text-decoration:none;color:var(--muted)} footer a:hover{color:var(--tex
       <span>Support: <span class="mail">support@fitnouriva.com</span></span>
     </nav>
     <p>© 2026 Fitnouriva</p>
-    <p class="disclaimer">Fitnouriva provides estimates for general fitness and nutrition tracking. It is not a medical device and does not give medical advice. Google Play and Health Connect are trademarks of Google LLC.</p>
+    <p class="disclaimer">Fitnouriva gives estimates for general fitness and nutrition tracking. It is not a medical device. It does not give medical advice. Google Play and Health Connect are trademarks of Google LLC.</p>
   </div>
 </footer>
 
 <script>
-  /* Paste your Play Store listing URL here once it's live.
-     While empty, every "Get it on Google Play" button scrolls to Pricing. */
-  const PLAY_URL = "";
+  /* Every "Get the app" and "Get it on Google Play" button opens this listing.
+     Set it to "" to make the buttons scroll to Pricing again. */
+  const PLAY_URL = "https://play.google.com/store/apps/details?id=com.wildseapickle.fitnouriva";
   if (PLAY_URL) {
     document.querySelectorAll(".js-play").forEach(a => {
       a.href = PLAY_URL; a.target = "_blank"; a.rel = "noopener";
