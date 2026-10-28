@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Consumer Health Data Privacy Policy · Fitnouriva</title>
+<meta name="description" content="How Fitnouriva collects, uses, and shares consumer health data, and how to use your rights under the Washington My Health My Data Act and Nevada law.">
+<meta name="theme-color" content="#12151C">
+<link rel="canonical" href="https://fitnouriva.com/consumer-health-privacy.html">
+<link rel="icon" type="image/svg+xml" href="images/fitnouriva-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap">
+<style>
+/* Same Ink & Signal tokens as index.html */
+:root{
+  color-scheme: dark;
+  --ink:#12151C; --ink-2:#161A22; --surface:#1C202A;
+  --line:#2A303C; --line-soft:#222733;
+  --text:#F4F5F7; --muted:#A3AAB8; --faint:#6E7686;
+  --teal:#3ADCB8; --teal-ink:#0B2A24; --amber:#F0A93A;
+  --display:"Space Grotesk", "Instrument Sans", system-ui, sans-serif;
+  --body:"Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono:"Space Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --r:16px; --gutter:clamp(16px, 4vw, 40px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:80px}
+body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{color:var(--text)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.02em;line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0}
+
+.nav{position:sticky;top:0;z-index:20;background:rgba(18,21,28,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
+.nav .in{max-width:1180px;margin-inline:auto;padding-inline:var(--gutter);display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font:700 20px/1 var(--display);letter-spacing:-.02em}
+.brand img{width:32px;height:32px}
+.back{color:var(--muted);text-decoration:none;font-weight:500;font-size:15px}
+.back:hover{color:var(--text)}
+
+.layout{max-width:1180px;margin-inline:auto;padding:clamp(40px,6vw,72px) var(--gutter) 80px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.toc{position:sticky;top:96px;max-height:calc(100vh - 120px);overflow:auto;padding-right:8px}
+.toc .eyebrow{display:block;margin-bottom:12px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:t;display:grid;gap:2px}
+.toc li{counter-increment:t}
+.toc a{display:grid;grid-template-columns:28px 1fr;padding:5px 0;color:var(--muted);text-decoration:none;font-size:14px;line-height:1.4}
+.toc a::before{content:counter(t);font:400 12.5px/1.6 var(--mono);color:var(--faint)}
+.toc a:hover{color:var(--text)}
+@media (max-width:900px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .toc{position:static;max-height:none;background:var(--ink-2);border:1px solid var(--line-soft);border-radius:var(--r);padding:20px}
+}
+
+.eyebrow{font:600 12.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.doc{max-width:760px}
+.doc header{display:grid;gap:18px;margin-bottom:40px}
+.doc h1{font-size:clamp(34px,5vw,56px);font-weight:700;letter-spacing:-.035em}
+.lede{color:var(--muted);font-size:clamp(17px,1.6vw,19px)}
+.meta{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:8px 32px;margin:0;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.meta div{display:grid;gap:2px}
+.meta dt{font:600 11px/1.4 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.meta dd{margin:0;font:400 15px/1.4 var(--mono)}
+@media (max-width:560px){.meta{grid-template-columns:1fr}}
+
+.sec{padding-block:32px;border-top:1px solid var(--line-soft);display:grid;gap:14px}
+.sec h2{font-size:clamp(23px,2.6vw,28px);display:flex;gap:14px;align-items:baseline}
+.sec h2 .n{font:700 15px/1 var(--mono);color:var(--teal);min-width:24px}
+.sec h3{font:600 17px/1.35 var(--body);letter-spacing:0;margin-top:8px}
+.sec p,.sec li{color:#D5D9E0}
+.sec ul{margin:0;padding-left:22px;display:grid;gap:8px}
+.sec li::marker{color:var(--teal)}
+.note{background:rgba(240,169,58,.07);border:1px solid rgba(240,169,58,.25);border-radius:12px;padding:16px 18px;display:grid;gap:6px}
+.note-label{font:600 12px/1.3 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+.note p{color:var(--muted);font-size:15.5px}
+
+footer{border-top:1px solid var(--line-soft);padding-block:36px calc(36px + env(safe-area-inset-bottom,0px));color:var(--faint);font-size:14px}
+footer .in{max-width:1180px;margin-inline:auto;padding-inline:var(--gutter);display:flex;justify-content:space-between;gap:16px 24px;flex-wrap:wrap}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--text)}
+
+@media print{
+  :root{color-scheme:light}
+  body{background:#fff;color:#000}
+  .nav,.toc,footer{display:none}
+  .layout{display:block;padding:0}
+  .sec p,.sec li,.lede,.note p{color:#000}
+  .meta,.note{background:none;border-color:#999}
+  a{color:#000}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- Generated from the app's core/ui/.../legal/*Policy.kt by legal/web/policy_to_html.py in the app
+     repository (esimpson07/RecConnect). Change the policy there and regenerate; do not edit this file. -->
+
+<header class="nav">
+  <div class="in">
+    <a class="brand" href="./" aria-label="Fitnouriva home">
+      <img src="images/fitnouriva-icon.svg" alt="" width="32" height="32">
+      Fitnouriva
+    </a>
+    <a class="back" href="./">&larr; Back to home</a>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="Contents">
+    <span class="eyebrow">Contents</span>
+    <ol>
+<li><a href="#s1">Who this policy is for</a></li>
+<li><a href="#s2">The consumer health data that we collect, and why</a></li>
+<li><a href="#s3">Where the data comes from</a></li>
+<li><a href="#s4">Who gets the data</a></li>
+<li><a href="#s5">What we do not do</a></li>
+<li><a href="#s6">Your rights</a></li>
+<li><a href="#s7">How long we keep the data</a></li>
+    </ol>
+  </nav>
+
+  <main class="doc">
+    <header>
+      <span class="eyebrow">Legal</span>
+      <h1>Consumer Health Data Privacy Policy</h1>
+      <p class="lede">For people in Washington and Nevada. This policy adds to the <a href="privacy.html">Fitnouriva Privacy Policy</a>. The same policy is in the app, in Settings.</p>
+      <dl class="meta">
+        <div><dt>Applies to</dt><dd>Washington and Nevada</dd></div>
+        <div><dt>Effective</dt><dd>28 October 2026</dd></div>
+        <div><dt>Contact</dt><dd><a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a></dd></div>
+      </dl>
+    </header>
+
+<section class="sec" id="s1" aria-labelledby="s1-h">
+<h2 id="s1-h"><span class="n">1</span>Who this policy is for</h2>
+<p>The Washington My Health My Data Act and the Nevada consumer health data law give more protection to &quot;consumer health data&quot;. This is data that is linked, or reasonably linkable, to you.</p>
+<p>It identifies your past, present, or future physical or mental health. This policy tells you how Fitnouriva uses this type of data, and how you can use your rights under those laws.</p>
+<p>An individual developer (&quot;we&quot;, &quot;us&quot;) publishes Fitnouriva. This policy adds to the Fitnouriva Privacy Policy. The Privacy Policy covers all data that the app uses, and it continues to apply to you.</p>
+<p>We treat the data below in the same way for all persons, in all locations.</p>
+<p>You can read this policy in the app, in Settings, and at <a href="consumer-health-privacy.html">https://fitnouriva.com/consumer-health-privacy.html</a>. The Privacy Policy is at <a href="privacy.html">https://fitnouriva.com/privacy.html</a>.</p>
+</section>
+
+<section class="sec" id="s2" aria-labelledby="s2-h">
+<h2 id="s2-h"><span class="n">2</span>The consumer health data that we collect, and why</h2>
+<p>Fitnouriva collects only the consumer health data that is necessary for the features that you use:</p>
+<ul><li>Body profile and weigh-ins (weight, height, age, and sex, if you enter them): to calculate your burn, set your targets, and show your weight trend.</li><li>Workouts (exercises, sets, reps, weights, cardio time and distance, and notes): for your workout log, history, and progress charts.</li><li>Food diary and nutrition goals: to keep your diary and compare your food with your targets.</li><li>Health Connect data with your permission (steps, heart rate, calories burned, exercise sessions, and food from other apps): to show your activity and calorie burn.</li><li>Meal photos for &quot;Detect calories&quot;: to calculate the calories and portion size of a meal. The app analyzes the photo on your phone and discards it when you close the screen.</li><li>Food searches and barcodes, which can tell something about your diet: to find foods in our food database.</li><li>Nutrition labels that you share: to examine them and add the food to the shared food database.</li></ul>
+<p>All data in the first five items stays on your phone, and in your Health Connect or Google Drive if you use them. It never goes to our servers, and we cannot see it.</p>
+<p>Only food searches, barcodes, and shared labels go to our servers. They go with the identifiers in Section 7 of the Privacy Policy.</p>
+</section>
+
+<section class="sec" id="s3" aria-labelledby="s3-h">
+<h2 id="s3-h"><span class="n">3</span>Where the data comes from</h2>
+<ul><li>You, when you type data into the app, or point your camera at a meal, barcode, or label.</li><li>Health Connect, with your permission. It holds data from the other apps and devices that you connected to it.</li><li>Your Google Drive, if you restore a previous backup.</li></ul>
+</section>
+
+<section class="sec" id="s4" aria-labelledby="s4-h">
+<h2 id="s4-h"><span class="n">4</span>Who gets the data</h2>
+<p>We do not sell consumer health data. We share it only in these conditions:</p>
+<ul><li>Health Connect, and the other apps there with your permission: the foods that you log in Fitnouriva (name, meal, and nutrition facts). This applies only if Fitnouriva has permission to write them.</li><li>Google Drive: a copy of your Fitnouriva database in your own Google account, when you select &quot;Back up now&quot;.</li><li>Google Cloud, which hosts our servers. It processes food searches, barcodes, and shared labels only for us.</li><li>ML Kit from Google, which reads barcodes and labels on your phone. It can send Google data about its performance, but not your camera images.</li><li>Other Fitnouriva users see the nutrition facts from a label that you share, after approval. We publish no data that identifies you.</li><li>All persons to whom the law tells us to disclose data.</li></ul>
+<p>The only third party is Google LLC, in the roles above. Also the apps that you gave permission to in Health Connect. We have no affiliates.</p>
+</section>
+
+<section class="sec" id="s5" aria-labelledby="s5-h">
+<h2 id="s5-h"><span class="n">5</span>What we do not do</h2>
+<ul><li>We do not sell consumer health data or use it for advertising.</li><li>We do not collect your location. We use no geofences, near health care facilities or in other locations.</li><li>We use no analytics, advertising, or data broker services.</li></ul>
+</section>
+
+<section class="sec" id="s6" aria-labelledby="s6-h">
+<h2 id="s6-h"><span class="n">6</span>Your rights</h2>
+<p>You have the right to:</p>
+<ul><li>Confirm if we collect, share, or sell your consumer health data, and get a copy of it.</li><li>Get a list of all third parties and affiliates that got the data from us, and their contact data.</li><li>Withdraw your consent for us to collect or share the data.</li><li>Tell us to delete the data.</li></ul>
+<h3>Data on your phone</h3>
+<p>Most of your consumer health data never goes out of your phone. As a result, you can use your rights on it yourself, immediately:</p>
+<ul><li>&quot;Export database&quot; in Settings gives you a copy.</li><li>&quot;Delete data on this phone&quot; deletes it, with the cached Health Connect totals.</li><li>&quot;Delete Drive backup&quot; removes your backup.</li><li>To withdraw consent to Health Connect access, remove the permissions in the Android settings.</li><li>To stop food search, barcode lookup, and label sharing, decline the Privacy Policy in Settings.</li></ul>
+<h3>Data on our servers</h3>
+<p>To use your rights for data that we keep, send an email to <a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a>. Tell us which right you want to use.</p>
+<p>Also give us the Google account that you shared labels from, or the email address of your Google Play subscription. Then we can find your records and confirm that they are yours.</p>
+<p>When we delete your data from our database, Google Cloud keeps no copy. We have no separate backups of our database.</p>
+<p>We cannot delete single entries from the server logs. Google Cloud deletes them automatically after 30 days.</p>
+<p>We reply in 45 days or less after we get your request. If we must have more time, we tell you why in those 45 days. Then we can use a maximum of 45 more days.</p>
+<p>Requests are free, a maximum of two times in each 12 months. If you use these rights, we do not treat you differently or charge you more.</p>
+<h3>Appeals</h3>
+<p>If we refuse your request, you can appeal. Reply to our answer with the word &quot;Appeal&quot;. We answer your appeal in writing in 45 days or less, and tell you our decision and the reason.</p>
+<p>If we refuse your appeal, you can make a complaint to the Washington State Attorney General (<a href="https://www.atg.wa.gov/">atg.wa.gov</a>) or the Nevada Attorney General (<a href="https://www.ag.nv.gov/">ag.nv.gov</a>).</p>
+</section>
+
+<section class="sec" id="s7" aria-labelledby="s7-h">
+<h2 id="s7-h"><span class="n">7</span>How long we keep the data</h2>
+<p>Data on your phone stays until you delete it or remove the app. On our servers, we delete shared labels that wait for review 30 days after you share them.</p>
+<p>If a reviewer approves a label, we delete the photo and the data that identifies you immediately, and keep only the nutrition facts. If a reviewer rejects a label, we delete it 30 days after the rejection.</p>
+<p>We delete server logs, which can include barcodes, after 30 days. We do not keep search text.</p>
+<aside class="note"><span class="note-label">Contact</span><p>Questions about this policy: <a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a>. Effective 28 October 2026.</p></aside>
+</section>
+  </main>
+</div>
+
+<footer>
+  <div class="in">
+    <span>&copy; 2026 Fitnouriva</span>
+    <span><a href="./">Home</a> &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="consumer-health-privacy.html">Consumer health data</a> &middot; Support: <a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
