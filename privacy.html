@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy · Fitnouriva</title>
+<meta name="description" content="The Fitnouriva privacy policy: which data the app uses, why, where it goes, how long we keep it, and which options you have.">
+<meta name="theme-color" content="#12151C">
+<link rel="canonical" href="https://fitnouriva.com/privacy.html">
+<link rel="icon" type="image/svg+xml" href="images/fitnouriva-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap">
+<style>
+/* Same Ink & Signal tokens as index.html */
+:root{
+  color-scheme: dark;
+  --ink:#12151C; --ink-2:#161A22; --surface:#1C202A;
+  --line:#2A303C; --line-soft:#222733;
+  --text:#F4F5F7; --muted:#A3AAB8; --faint:#6E7686;
+  --teal:#3ADCB8; --teal-ink:#0B2A24; --amber:#F0A93A;
+  --display:"Space Grotesk", "Instrument Sans", system-ui, sans-serif;
+  --body:"Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono:"Space Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --r:16px; --gutter:clamp(16px, 4vw, 40px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:80px}
+body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{color:var(--text)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.02em;line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0}
+
+.nav{position:sticky;top:0;z-index:20;background:rgba(18,21,28,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
+.nav .in{max-width:1180px;margin-inline:auto;padding-inline:var(--gutter);display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font:700 20px/1 var(--display);letter-spacing:-.02em}
+.brand img{width:32px;height:32px}
+.back{color:var(--muted);text-decoration:none;font-weight:500;font-size:15px}
+.back:hover{color:var(--text)}
+
+.layout{max-width:1180px;margin-inline:auto;padding:clamp(40px,6vw,72px) var(--gutter) 80px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.toc{position:sticky;top:96px;max-height:calc(100vh - 120px);overflow:auto;padding-right:8px}
+.toc .eyebrow{display:block;margin-bottom:12px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:t;display:grid;gap:2px}
+.toc li{counter-increment:t}
+.toc a{display:grid;grid-template-columns:28px 1fr;padding:5px 0;color:var(--muted);text-decoration:none;font-size:14px;line-height:1.4}
+.toc a::before{content:counter(t);font:400 12.5px/1.6 var(--mono);color:var(--faint)}
+.toc a:hover{color:var(--text)}
+@media (max-width:900px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .toc{position:static;max-height:none;background:var(--ink-2);border:1px solid var(--line-soft);border-radius:var(--r);padding:20px}
+}
+
+.eyebrow{font:600 12.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.doc{max-width:760px}
+.doc header{display:grid;gap:18px;margin-bottom:40px}
+.doc h1{font-size:clamp(38px,5vw,56px);font-weight:700;letter-spacing:-.035em}
+.lede{color:var(--muted);font-size:clamp(17px,1.6vw,19px)}
+.meta{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:8px 32px;margin:0;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.meta div{display:grid;gap:2px}
+.meta dt{font:600 11px/1.4 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.meta dd{margin:0;font:400 15px/1.4 var(--mono)}
+@media (max-width:560px){.meta{grid-template-columns:1fr}}
+
+.sec{padding-block:32px;border-top:1px solid var(--line-soft);display:grid;gap:14px}
+.sec h2{font-size:clamp(23px,2.6vw,28px);display:flex;gap:14px;align-items:baseline}
+.sec h2 .n{font:700 15px/1 var(--mono);color:var(--teal);min-width:24px}
+.sec h3{font:600 17px/1.35 var(--body);letter-spacing:0;margin-top:8px}
+.sec p,.sec li{color:#D5D9E0}
+.sec ul{margin:0;padding-left:22px;display:grid;gap:8px}
+.sec li::marker{color:var(--teal)}
+.note{background:rgba(240,169,58,.07);border:1px solid rgba(240,169,58,.25);border-radius:12px;padding:16px 18px;display:grid;gap:6px}
+.note-label{font:600 12px/1.3 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+.note p{color:var(--muted);font-size:15.5px}
+
+footer{border-top:1px solid var(--line-soft);padding-block:36px calc(36px + env(safe-area-inset-bottom,0px));color:var(--faint);font-size:14px}
+footer .in{max-width:1180px;margin-inline:auto;padding-inline:var(--gutter);display:flex;justify-content:space-between;gap:16px 24px;flex-wrap:wrap}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--text)}
+
+@media print{
+  :root{color-scheme:light}
+  body{background:#fff;color:#000}
+  .nav,.toc,footer{display:none}
+  .layout{display:block;padding:0}
+  .sec p,.sec li,.lede,.note p{color:#000}
+  .meta,.note{background:none;border-color:#999}
+  a{color:#000}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- Generated from PrivacyPolicy.kt by legal/web/policy_to_html.py in the app repository
+     (esimpson07/RecConnect). Change the policy there and regenerate; do not edit this file. -->
+
+<header class="nav">
+  <div class="in">
+    <a class="brand" href="./" aria-label="Fitnouriva home">
+      <img src="images/fitnouriva-icon.svg" alt="" width="32" height="32">
+      Fitnouriva
+    </a>
+    <a class="back" href="./">&larr; Back to home</a>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="Contents">
+    <span class="eyebrow">Contents</span>
+    <ol>
+<li><a href="#s1">Who we are and what this policy covers</a></li>
+<li><a href="#s2">Summary</a></li>
+<li><a href="#s3">Data that you enter</a></li>
+<li><a href="#s4">Camera features</a></li>
+<li><a href="#s5">Health Connect</a></li>
+<li><a href="#s6">Your Google account and Drive backup</a></li>
+<li><a href="#s7">The food database, barcodes, and shared labels</a></li>
+<li><a href="#s8">Subscriptions and purchases</a></li>
+<li><a href="#s9">Other phone features</a></li>
+<li><a href="#s10">Data that we collect automatically</a></li>
+<li><a href="#s11">How we use data</a></li>
+<li><a href="#s12">Where we keep your data</a></li>
+<li><a href="#s13">Who gets your data</a></li>
+<li><a href="#s14">How long we keep data</a></li>
+<li><a href="#s15">Your options and rights</a></li>
+<li><a href="#s16">Health data</a></li>
+<li><a href="#s17">Washington and Nevada</a></li>
+<li><a href="#s18">Children and teens</a></li>
+<li><a href="#s19">International transfers</a></li>
+<li><a href="#s20">Security</a></li>
+<li><a href="#s21">Changes to this policy</a></li>
+<li><a href="#s22">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <main class="doc">
+    <header>
+      <span class="eyebrow">Legal</span>
+      <h1>Privacy Policy</h1>
+      <p class="lede">This policy tells you which data Fitnouriva uses, why, where it goes, and which options you have. The same policy is in the app, in Settings.</p>
+      <dl class="meta">
+        <div><dt>Version</dt><dd>1.0</dd></div>
+        <div><dt>Effective</dt><dd>28 October 2026</dd></div>
+        <div><dt>Contact</dt><dd><a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a></dd></div>
+      </dl>
+    </header>
+
+<section class="sec" id="s1" aria-labelledby="s1-h">
+<h2 id="s1-h"><span class="n">1</span>Who we are and what this policy covers</h2>
+<p>Fitnouriva is an Android app for workouts, nutrition, and body measurements. An individual developer (&quot;we&quot;, &quot;us&quot;) publishes it. This policy tells you which data the app and its two small servers use. It also tells you why, where the data goes, how long we keep it, and which options you have.</p>
+<p>One server verifies subscriptions. The other server operates the food database.</p>
+<p>You can read this policy in the app, in Settings, and at <a href="https://fitnouriva.com/privacy.html">https://fitnouriva.com/privacy.html</a>.</p>
+<p>This policy does not cover the apps and services of Google, for example Health Connect, Google Play, Google Drive, and Google sign-in. These have their own privacy policies. Those policies apply when you use them through Fitnouriva.</p>
+<aside class="note"><span class="note-label">If you live in Washington State</span><p>Washington and Nevada have their own laws about consumer health data. The separate Fitnouriva Consumer Health Data Privacy Policy covers these laws. Refer to Section 17.</p></aside>
+</section>
+
+<section class="sec" id="s2" aria-labelledby="s2-h">
+<h2 id="s2-h"><span class="n">2</span>Summary</h2>
+<ul><li>Your workouts, food diary, weigh-ins, and body profile stay on your phone. They never go to our servers.</li><li>The app analyzes food photos for &quot;Detect calories&quot; on your phone. It never uploads them.</li><li>The app reads Health Connect data on your phone to show it to you. It never sends this data to our servers.</li><li>Our servers get only the data that some features must have: food searches, barcodes, shared labels, and subscription data.</li><li>We do not sell your data. We do not show ads. We use no analytics services and no advertising services.</li><li>In Settings, you can export or delete all data on your phone. You can delete your Drive backup separately.</li></ul>
+</section>
+
+<section class="sec" id="s3" aria-labelledby="s3-h">
+<h2 id="s3-h"><span class="n">3</span>Data that you enter</h2>
+<p>You type or record all the data below. The app keeps it in a database on your phone and never sends it to our servers:</p>
+<ul><li>Body profile: weight, height, age, and sex, if you enter them. The app uses a default weight until you enter your weight. The other fields can stay empty.</li><li>Weigh-ins: one weight for each day, with its date and the time that you logged it.</li><li>Workouts: exercises, sets, reps, weight lifted, cardio time and distance, workout names, and notes. Also the time of each set, which the app uses to show your rest times.</li><li>Routines that you save, with their exercises and targets.</li><li>Food diary: the foods that you log, the quantity, the meal, and the time.</li><li>Foods and exercises that you make, your favorite foods, and foods that you save from a search, a barcode, or a label scan.</li><li>Goals and settings: calorie and macro goals, units, and rest timer settings.</li></ul>
+</section>
+
+<section class="sec" id="s4" aria-labelledby="s4-h">
+<h2 id="s4-h"><span class="n">4</span>Camera features</h2>
+<p>The camera is optional and must have your permission. It operates only while one of these screens is open. These features are not for photos of persons. They are for a barcode, a label, or a plate.</p>
+<ul><li>Barcode scan: the app reads the barcode on your phone. The camera image stays on your phone. The app sends only the barcode digits to our food database to find the food (refer to Section 7).</li><li>Label scan: the app reads the text of a nutrition label on your phone. The photo stays on your phone, unless you share the label (refer to Section 7).</li><li>&quot;Detect calories&quot;: an AI model in the app calculates an estimate of the calories, macros, portion size, and ingredients of a meal. The app analyzes the photo on your phone and never uploads it. The app discards the photo when you close the screen. Only the food and quantity that you confirm go into your diary.</li></ul>
+<p>Barcode and text reading use ML Kit from Google, which operates on your phone. The ML Kit terms say that ML Kit can connect to Google servers to get updates. ML Kit can also send Google data about its performance and use. ML Kit does not send your camera images.</p>
+<aside class="note"><span class="note-label">No company gets your food photos</span><p>A previous version of Fitnouriva sent food photos through our server to the Claude AI from Anthropic, to calculate calories. The app does not do this now. The model is in the app and operates on your phone. As a result, no company gets your food photos, and we do not get them.</p></aside>
+</section>
+
+<section class="sec" id="s5" aria-labelledby="s5-h">
+<h2 id="s5-h"><span class="n">5</span>Health Connect</h2>
+<p>Health Connect is the shared Android store for health and fitness data. Health Connect is optional, and you select the permissions to give. With your permission, Fitnouriva can do these tasks:</p>
+<ul><li>Read your steps, heart rate, total calories burned, active calories burned, and exercise sessions. The app shows them and uses them to calculate your calorie burn.</li><li>Read food that other apps logged, and show it next to your diary. The app never adds this food to your totals.</li><li>Write the foods that you log in Fitnouriva to Health Connect: name, meal, calories, protein, carbs, fat, fiber, sugar, and sodium. Other apps with your permission can then see them. When you delete the entry in Fitnouriva, the app also deletes it from Health Connect.</li></ul>
+<p>The app never sends Health Connect data to our servers. The app keeps a small cache on your phone, so that the home screen opens quickly. The cache holds the step count and calories burned for each day, for a maximum of approximately 13 months.</p>
+<p>The cache does not hold heart rate or exercise sessions. Your Drive backup and your exported database do not include the cache. The app deletes the cache when you use &quot;Delete data on this phone&quot; or remove the app.</p>
+<p>Health Connect access operates only while your subscription is active. Previous versions of Fitnouriva also wrote finished workouts to Health Connect. The current version does not. If you delete one of those workouts in Fitnouriva, its copy stays in Health Connect. To remove the copy, use &quot;Data and access&quot; in Health Connect.</p>
+<aside class="note"><span class="note-label">Limited Use</span><p>Fitnouriva obeys the Health Connect Permissions policy, which includes the Limited Use requirements, for all data from Health Connect. We do not use this data for advertising. We do not sell it, and we let no person read it. We use it only for the features in this policy.</p></aside>
+</section>
+
+<section class="sec" id="s6" aria-labelledby="s6-h">
+<h2 id="s6-h"><span class="n">6</span>Your Google account and Drive backup</h2>
+<h3>Sign-in</h3>
+<p>Google sign-in is optional. Before you sign in, you must agree to this policy. When you sign in, Google gives the app your account ID, email address, display name, and a link to your profile photo.</p>
+<p>The app keeps these only on your phone, and the Android backup does not include them. The app gets your profile photo from the Google servers to show it. The app does not send your account data to our servers. The only exception is when you share a nutrition label (refer to Section 7).</p>
+<p>Sign-in does not keep the data of different persons separate. All persons who use Fitnouriva on a phone can see all the Fitnouriva data on that phone. When you sign out, the data stays.</p>
+<h3>Drive backup</h3>
+<p>When you select &quot;Back up now&quot;, the app copies its database to a private, hidden folder in your Google Drive. Only Fitnouriva can open this folder. The database holds your workouts, routines, food diary, custom foods and exercises, weigh-ins, body profile, goals, and settings.</p>
+<p>The file goes directly from your phone to Google Drive. It never goes through our servers. Each backup replaces the previous backup. Your Google account protects the backup. There is no separate password.</p>
+<p>The backup does not include Health Connect data, the cached daily totals in Section 5, your Google account data, or your subscription status.</p>
+<p>When you restore a backup, the backup replaces all the data on your phone. When you sign out, the backup stays. To delete it, use &quot;Delete Drive backup&quot; in Settings.</p>
+<aside class="note"><span class="note-label">Google API data</span><p>Fitnouriva obeys the Google API Services User Data Policy, which includes the Limited Use requirements, for all data from Google APIs. Drive access is only to the hidden Fitnouriva app folder. Fitnouriva cannot see other files in your Drive.</p></aside>
+</section>
+
+<section class="sec" id="s7" aria-labelledby="s7-h">
+<h2 id="s7-h"><span class="n">7</span>The food database, barcodes, and shared labels</h2>
+<p>For these features, you must agree to this policy and have an active subscription. Each request includes a record that our server signed when it verified your purchase.</p>
+<p>From that record, our server reads a hashed identifier of your subscription. A hashed identifier is a scrambled value. For these features, our server never sees your purchase token.</p>
+<ul><li>Food search: the app sends the text that you type to our server, in the body of the request, not in the web address. Our server keeps no search history.</li><li>Search results come from USDA FoodData Central (public domain, CC0; <a href="https://fdc.nal.usda.gov/">https://fdc.nal.usda.gov/</a>) and from foods that other users gave. The app saves the foods that you select on your phone for offline use.</li><li>Barcode lookup: the app sends the barcode digits to our server in the web address. As a result, barcodes can show in the request logs of our server (refer to Section 10).</li><li>Label sharing: this is optional and stays off until you set it to on each time. You must have a Google account to share a label.</li><li>When you share, the app sends the label photo (made smaller first) and the name, barcode, serving size, and nutrition facts that you confirmed. It also sends the Android ID of your phone and a Google token that shows which account shares.</li></ul>
+<p>From that Google token, our server keeps your Google account ID and email address with the submission. Then the reviewer can see who sent it, and can block an account that sends abuse.</p>
+<p>Google also puts your display name and a link to your profile photo in each token of this type. Our server verifies the token but does not keep these two items. A factory reset changes the Android ID. The Android ID is not your name, email, or advertising ID.</p>
+<p>A person examines each shared label. If the person approves the label, the app publishes only the name, brand, barcode, serving, and nutrition facts of the food to the food database. All Fitnouriva users can see these.</p>
+<p>At that time, we delete your photo, account data, and phone data. No published data identifies you. During the review, the reviewer&#x27;s computer keeps the photo for a short time. The review tool deletes the photo when it closes.</p>
+</section>
+
+<section class="sec" id="s8" aria-labelledby="s8-h">
+<h2 id="s8-h"><span class="n">8</span>Subscriptions and purchases</h2>
+<p>Fitnouriva is a subscription: weekly, monthly, or annual, with a free trial for new subscribers. Google Play does all the billing. We never see your card number, billing address, or payment data.</p>
+<ul><li>Purchase check: the app sends our server the purchase token from Google Play, the product ID, the app package name, and a random one-time value.</li><li>Our server asks Google Play if the purchase is valid. Then it sends back a signed record of the status, plan, trial offer, end date, and auto-renewal setting. The app keeps this record on your phone.</li><li>The subscription cannot operate without this check. As a result, the check occurs if you agree to the optional features in Section 7 or not.</li><li>Refunds: Google Play tells our server when it refunds a subscription. Then our server keeps a hashed copy of the purchase token permanently.</li><li>With this copy, a refunded purchase cannot open the app again. Our server never keeps the token itself.</li><li>Trial reminder: three days before a free trial changes to a paid subscription, the app shows a reminder. The phone sets the reminder and sends no data.</li></ul>
+</section>
+
+<section class="sec" id="s9" aria-labelledby="s9-h">
+<h2 id="s9-h"><span class="n">9</span>Other phone features</h2>
+<ul><li>Notifications (optional): trial reminders and the rest timer. The phone makes them. You can set each type to off in the Android settings.</li><li>Screen lock: before you export or delete your data, the app asks you to confirm with your screen lock. Android does this check. Fitnouriva never gets your fingerprint, face, or PIN.</li><li>Policy answer: the app keeps your answer to this policy, and the date of your answer, on your phone.</li></ul>
+</section>
+
+<section class="sec" id="s10" aria-labelledby="s10-h">
+<h2 id="s10-h"><span class="n">10</span>Data that we collect automatically</h2>
+<h3>To prevent abuse</h3>
+<ul><li>Our servers set a daily limit for the requests from each subscription. They use the hashed subscription identifier from Section 7.</li><li>Our servers also set a limit for label submissions and purchase checks from each IP address. They keep the IP address in a daily counter.</li><li>We keep a list of the hashed subscription identifiers and Google account IDs that we blocked for abuse of the food database, with the reason.</li></ul>
+<h3>Server logs</h3>
+<p>Our hosting provider (Google Cloud) records data about each request to our servers. This data includes the IP address, the web address (which can include a barcode), the time, the response status, and the device or software type.</p>
+<p>Our servers also log the hashed subscription identifier or Google account ID when they refuse or limit a request, or get a label. They never log email addresses, search text, purchase tokens, or Google tokens.</p>
+<p>Google Cloud keeps request logs for 30 days, then deletes them automatically. Only we, and Google as our host, can get access to them. We make no other copies.</p>
+<p>Google Cloud also keeps an audit log of changes to our cloud configuration, for example a new server version, for 400 days. This log records our own administrative tasks, not your requests.</p>
+<h3>Data that we do not collect</h3>
+<ul><li>No location. Fitnouriva asks for no GPS permission and no other location permission. (IP addresses are above.)</li><li>No contacts, no microphone, no photos from your gallery, and no files outside the app.</li><li>No motion sensor data. Steps come only from Health Connect, and only with your permission.</li><li>No advertising ID. No advertising, analytics, or crash report services of any type.</li></ul>
+</section>
+
+<section class="sec" id="s11" aria-labelledby="s11-h">
+<h2 id="s11-h"><span class="n">11</span>How we use data</h2>
+<ul><li>Body profile and weigh-ins: to calculate your calorie burn, set your targets, and show your weight trend.</li><li>Workouts and routines: for your workout log, history, progress charts, and rest time charts.</li><li>Food diary and goals: for your nutrition diary and daily targets.</li><li>Health Connect data: to show your activity and heart rate, calculate your daily calorie burn, and show food from other apps.</li><li>Food searches and barcodes: to find foods in the database.</li><li>Shared labels: to examine them and add the food to the shared database.</li><li>Google account data: to show who is signed in, for Drive backup, and to identify who shared a label so that we can block abuse.</li><li>Purchase data: to verify your subscription and to stop refunded purchases.</li><li>Hashed identifiers, IP addresses, Android IDs, and server logs: to keep the service available, prevent abuse, and repair problems.</li></ul>
+<p>We do not use this data for advertising. We make no profiles of you beyond the necessary data for these features. We make no automated decisions that have legal or similarly important effects on you.</p>
+<h3>Legal bases (EEA, UK, and Switzerland)</h3>
+<ul><li>Contract, to supply the app and your subscription: your workouts, diary, profile, and purchase checks.</li><li>Your consent: Health Connect access, the optional features in Section 7, Google sign-in, and Drive backup.</li><li>You can withdraw your consent at any time. This does not change the lawfulness of the processing before you withdrew it.</li><li>Your explicit consent for health data, which you give when you enter it or connect Health Connect.</li><li>Our legitimate interest to keep the service safe and prevent abuse: rate limits, block lists, and server logs.</li><li>Legal obligations, when a law tells us to keep or disclose data.</li></ul>
+</section>
+
+<section class="sec" id="s12" aria-labelledby="s12-h">
+<h2 id="s12-h"><span class="n">12</span>Where we keep your data</h2>
+<ul><li>On your phone: all data in Sections 3, 6, and 9. Also the Health Connect cache from Section 5, labels that wait to go to our server, and your signed subscription record.</li><li>The Android app sandbox and the encryption of your phone protect this data. When you remove Fitnouriva, Android deletes all of it.</li><li>In Health Connect: the data that you gave permission for. Android keeps and controls this data, not Fitnouriva.</li><li>In your Google Drive: your backup, if you make one.</li><li>On our servers (Google Cloud, United States): shared labels for review, the published food database, daily request counters, the block list, refund records, and server logs.</li><li>Our servers never keep your workouts, food diary, weigh-ins, or body profile.</li></ul>
+<h3>Automatic Android backup</h3>
+<p>Fitnouriva stops the automatic Android cloud backup and the phone-to-phone transfer for its database and settings. To move your data, use Drive backup or export your database.</p>
+<p>Previous versions of the app possibly left copies in your Android backup. You can remove these copies in the Android settings.</p>
+</section>
+
+<section class="sec" id="s13" aria-labelledby="s13-h">
+<h2 id="s13-h"><span class="n">13</span>Who gets your data</h2>
+<p>We do not sell your data. We do not share it with advertisers or data brokers. We share data only in these conditions:</p>
+<ul><li>Google, for the services that Fitnouriva uses: Health Connect, Google Play, Google sign-in, Google Drive, ML Kit (refer to Section 4), and Google Cloud, our host.</li><li>Other Fitnouriva users: the nutrition facts from a label that you share, after approval, with no data that identifies you.</li><li>Other apps with your permission in Health Connect: the foods that you log in Fitnouriva.</li><li>When the law tells us to, or to protect the rights, safety, or security of our users, the public, or Fitnouriva.</li><li>If a different person or company buys or gets Fitnouriva, the limited data on our servers goes too. This policy continues to apply to it.</li></ul>
+<aside class="note"><span class="note-label">Google Cloud is our host</span><p>Our servers operate on Google Cloud. This is a hosting choice. It is separate from your personal Google account. We keep label photos and anti-abuse records on infrastructure that we control, not in your Google account.</p></aside>
+</section>
+
+<section class="sec" id="s14" aria-labelledby="s14-h">
+<h2 id="s14-h"><span class="n">14</span>How long we keep data</h2>
+<ul><li>Data on your phone: until you delete it in the app, use &quot;Delete data on this phone&quot;, or remove Fitnouriva.</li><li>Cached daily step and calorie totals: approximately 13 months. Then the app removes them automatically.</li><li>Shared labels that wait on your phone: a maximum of 30 days. Then the app removes them.</li><li>Your Drive backup: until you replace it or delete it.</li><li>Shared labels that wait for review: the photo, Android ID, Google account ID and email, and hashed subscription identifier.</li><li>Our server deletes these automatically 30 days after you share them. If a reviewer approves the label before then, we delete them immediately.</li><li>After approval, we keep only the nutrition facts. If a reviewer rejects the label, we delete these items 30 days after the rejection.</li><li>Google removes expired records in the background, usually less than one day after the end date.</li><li>Published nutrition facts: we keep them as part of the food database.</li><li>Daily request counters, which include the counters for each IP address: deleted automatically two days after we write them.</li><li>Block list records: until we remove the block.</li><li>Refund records (hashed purchase token): kept permanently, so that a refunded purchase can never open the app again.</li><li>Server request logs: 30 days (refer to Section 10).</li></ul>
+</section>
+
+<section class="sec" id="s15" aria-labelledby="s15-h">
+<h2 id="s15-h"><span class="n">15</span>Your options and rights</h2>
+<ul><li>Permissions: camera, notification, and Health Connect access are optional. You can change them at any time in the Android settings. The app operates without them.</li><li>Optional features: you can agree to this policy or decline it at any time in Settings. When you decline, the features in Section 7, Google sign-in, and Drive backup stop. No data is deleted.</li><li>Correct your data: you can edit or delete all the data that you entered in the app.</li><li>Export your data: &quot;Export database&quot; in Settings saves a copy of your data as a file. The file contains private health data and has no password. Keep it in a safe location.</li><li>Delete your data: &quot;Delete data on this phone&quot; in Settings deletes your data and the cached Health Connect totals. It also cancels labels that wait to go, resets your settings, and signs you out.</li><li>These controls operate without a subscription, and without your agreement to this policy.</li><li>Other copies: to delete your Drive backup, use &quot;Delete Drive backup&quot;. To delete Fitnouriva records in Health Connect, use &quot;Data and access&quot; in Health Connect.</li><li>If you remove the permission or remove the app, those Health Connect records stay.</li><li>When you delete data on your phone, your subscription continues. Cancel it in Google Play. Server records, for example shared labels and anti-abuse records, also stay.</li><li>To ask us to delete server records, send an email to <a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a>.</li></ul>
+<h3>Privacy rights where you live</h3>
+<p>Where you live, you can possibly have these rights: to know which data we keep about you, get a copy, correct it, and delete it. Also, to limit or object to how we use it, withdraw your consent, and opt out of its sale or use for targeted advertising.</p>
+<p>We do not sell personal data and do not use it for advertising. As a result, there is no sale or advertising to opt out of. In the EEA, the UK, and Switzerland, you can also make a complaint to your data protection authority.</p>
+<p>To make a request, send an email to <a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a>. We must confirm that the request is yours. For server records, this usually means the Google account or subscription of the record. If you use these rights, we do not treat you differently.</p>
+</section>
+
+<section class="sec" id="s16" aria-labelledby="s16-h">
+<h2 id="s16-h"><span class="n">16</span>Health data</h2>
+<p>Workouts, food, weight, and Health Connect data are health data. We treat them as sensitive data in all locations.</p>
+<ul><li>We never sell health data. We never use it for advertising or analytics.</li><li>Your diary, workouts, weigh-ins, body profile, and Health Connect data never go to our servers.</li><li>We do not collect location. We do not use geofences, and we target nothing from visits to health facilities.</li></ul>
+</section>
+
+<section class="sec" id="s17" aria-labelledby="s17-h">
+<h2 id="s17-h"><span class="n">17</span>Washington and Nevada</h2>
+<p>If you live in Washington or Nevada, our Consumer Health Data Privacy Policy also applies to you. It tells you which consumer health data we collect and share.</p>
+<p>It also tells you how to see this data, delete it, or withdraw consent. And it tells you how to appeal if we refuse a request. You can read it in Settings.</p>
+</section>
+
+<section class="sec" id="s18" aria-labelledby="s18-h">
+<h2 id="s18-h"><span class="n">18</span>Children and teens</h2>
+<p>Fitnouriva is for persons who are 13 years old or older. It is not for children younger than 13. The app accepts only ages from 13 to 100.</p>
+<p>If the age in a profile is less than 18, the app stops the adult calorie and macro targets.</p>
+<p>If you are younger than 18, or younger than the age where the law where you live lets you agree to this policy yourself, a parent or guardian must give you permission to use Fitnouriva.</p>
+<p>If you think that a child younger than 13 shared data with us, send an email to <a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a>. We will delete the data.</p>
+</section>
+
+<section class="sec" id="s19" aria-labelledby="s19-h">
+<h2 id="s19-h"><span class="n">19</span>International transfers</h2>
+<p>Our servers are in the United States. If you use Fitnouriva outside the US, our servers process the limited data that they get (Section 12) in the US.</p>
+<p>When the law tells us to, we use applicable safeguards for these transfers, for example standard contractual clauses.</p>
+</section>
+
+<section class="sec" id="s20" aria-labelledby="s20-h">
+<h2 id="s20-h"><span class="n">20</span>Security</h2>
+<p>The app encrypts all data that it sends, and it refuses connections that are not encrypted. Our database has no direct internet connection. It is available only through our servers.</p>
+<p>Each request that reads or adds to the food database must show an active subscription. Shared labels must also come from a verified Google account. The Android app sandbox and phone encryption protect the data on your phone.</p>
+<p>No system is fully safe. As a result, we cannot guarantee full security. But we never send your data to locations other than the locations in this policy.</p>
+</section>
+
+<section class="sec" id="s21" aria-labelledby="s21-h">
+<h2 id="s21-h"><span class="n">21</span>Changes to this policy</h2>
+<p>If we change which data Fitnouriva collects or how we use it, we will update this policy, its version, and its effective date, in the app and at <a href="https://fitnouriva.com/privacy.html">https://fitnouriva.com/privacy.html</a>.</p>
+<p>When the policy changes, the app asks you to read it and answer again. Until you answer, the optional features in Section 7, Google sign-in, and Drive backup stay off. Settings shows when the policy changed after you agreed.</p>
+</section>
+
+<section class="sec" id="s22" aria-labelledby="s22-h">
+<h2 id="s22-h"><span class="n">22</span>Contact us</h2>
+<p>If you have questions about this policy, send an email to <a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a>. Also use this address to ask to see, correct, or delete your data. We reply in 30 days or less, or sooner if the law where you live tells us to.</p>
+</section>
+  </main>
+</div>
+
+<footer>
+  <div class="in">
+    <span>&copy; 2026 Fitnouriva</span>
+    <span><a href="./">Home</a> &middot; Support: <a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
