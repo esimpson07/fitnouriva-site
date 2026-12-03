@@ -142,8 +142,8 @@ footer a:hover{color:var(--text)}
       <h1>Privacy Policy</h1>
       <p class="lede">This policy tells you which data Fitnouriva uses, why, where it goes, and which options you have. The same policy is in the app, in Settings.</p>
       <dl class="meta">
-        <div><dt>Version</dt><dd>1.0</dd></div>
-        <div><dt>Effective</dt><dd>28 October 2026</dd></div>
+        <div><dt>Version</dt><dd>1.1</dd></div>
+        <div><dt>Effective</dt><dd>3 December 2026</dd></div>
         <div><dt>Contact</dt><dd><a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a></dd></div>
       </dl>
     </header>
@@ -202,9 +202,10 @@ footer a:hover{color:var(--text)}
 
 <section class="sec" id="s7" aria-labelledby="s7-h">
 <h2 id="s7-h"><span class="n">7</span>The food database, barcodes, and shared labels</h2>
-<p>For these features, you must agree to this policy and have an active subscription. Each request includes a record that our server signed when it verified your purchase.</p>
-<p>From that record, our server reads a hashed identifier of your subscription. A hashed identifier is a scrambled value. For these features, our server never sees your purchase token.</p>
-<ul><li>Food search: the app sends the text that you type to our server, in the body of the request, not in the web address. Our server keeps no search history.</li><li>Search results come from USDA FoodData Central (public domain, CC0; <a href="https://fdc.nal.usda.gov/">https://fdc.nal.usda.gov/</a>) and from foods that other users gave. The app saves the foods that you select on your phone for offline use.</li><li>Barcode lookup: the app sends the barcode digits to our server in the web address. As a result, barcodes can show in the request logs of our server (refer to Section 10).</li><li>Label sharing: this is optional and stays off until you set it to on each time. You must have a Google account to share a label.</li><li>When you share, the app sends the label photo (made smaller first) and the name, barcode, serving size, and nutrition facts that you confirmed. It also sends the Android ID of your phone and a Google token that shows which account shares.</li></ul>
+<p>For these features, you must agree to this policy. Food search and barcode lookup are part of the free plan. For label sharing, you must have an active subscription.</p>
+<p>On the free plan, the app sends no subscription data with a food search or a barcode lookup. Our server counts these requests for each IP address (refer to Section 10).</p>
+<p>If you subscribe, each request includes a record that our server signed when it verified your purchase. From that record, our server reads a hashed identifier of your subscription. A hashed identifier is a scrambled value. For these features, our server never sees your purchase token.</p>
+<ul><li>Food search: the app sends the text that you type to our server, in the body of the request, not in the web address. Our server keeps no search history.</li><li>Search results come from USDA FoodData Central (public domain, CC0; <a href="https://fdc.nal.usda.gov/">https://fdc.nal.usda.gov/</a>) and from foods that other users gave. The app saves the foods that you select on your phone for offline use.</li><li>Barcode lookup: the app sends the barcode digits to our server in the web address. As a result, barcodes can show in the request logs of our server (refer to Section 10).</li><li>Label sharing: this is optional, is part of Premium, and stays off until you set it to on each time. You must have a Google account to share a label.</li><li>When you share, the app sends the label photo (made smaller first) and the name, barcode, serving size, and nutrition facts that you confirmed. It also sends the Android ID of your phone and a Google token that shows which account shares.</li></ul>
 <p>From that Google token, our server keeps your Google account ID and email address with the submission. Then the reviewer can see who sent it, and can block an account that sends abuse.</p>
 <p>Google also puts your display name and a link to your profile photo in each token of this type. Our server verifies the token but does not keep these two items. A factory reset changes the Android ID. The Android ID is not your name, email, or advertising ID.</p>
 <p>A person examines each shared label. If the person approves the label, the app publishes only the name, brand, barcode, serving, and nutrition facts of the food to the food database. All Fitnouriva users can see these.</p>
@@ -213,7 +214,8 @@ footer a:hover{color:var(--text)}
 
 <section class="sec" id="s8" aria-labelledby="s8-h">
 <h2 id="s8-h"><span class="n">8</span>Subscriptions and purchases</h2>
-<p>Fitnouriva is a subscription: weekly, monthly, or annual, with a free trial for new subscribers. Google Play does all the billing. We never see your card number, billing address, or payment data.</p>
+<p>Fitnouriva is free to use. Premium is an optional subscription: weekly, monthly, or annual, with a free trial for new subscribers. Premium adds Health Connect, &quot;Detect calories&quot;, weight estimates, and label sharing.</p>
+<p>Google Play does all the billing. We never see your card number, billing address, or payment data. If you do not subscribe, the app sends no purchase data.</p>
 <ul><li>Purchase check: the app sends our server the purchase token from Google Play, the product ID, the app package name, and a random one-time value.</li><li>Our server asks Google Play if the purchase is valid. Then it sends back a signed record of the status, plan, trial offer, end date, and auto-renewal setting. The app keeps this record on your phone.</li><li>The subscription cannot operate without this check. As a result, the check occurs if you agree to the optional features in Section 7 or not.</li><li>Refunds: Google Play tells our server when it refunds a subscription. Then our server keeps a hashed copy of the purchase token permanently.</li><li>With this copy, a refunded purchase cannot open the app again. Our server never keeps the token itself.</li><li>Trial reminder: three days before a free trial changes to a paid subscription, the app shows a reminder. The phone sets the reminder and sends no data.</li></ul>
 </section>
 
@@ -225,7 +227,7 @@ footer a:hover{color:var(--text)}
 <section class="sec" id="s10" aria-labelledby="s10-h">
 <h2 id="s10-h"><span class="n">10</span>Data that we collect automatically</h2>
 <h3>To prevent abuse</h3>
-<ul><li>Our servers set a daily limit for the requests from each subscription. They use the hashed subscription identifier from Section 7.</li><li>Our servers also set a limit for label submissions and purchase checks from each IP address. They keep the IP address in a daily counter.</li><li>We keep a list of the hashed subscription identifiers and Google account IDs that we blocked for abuse of the food database, with the reason.</li></ul>
+<ul><li>Our servers set a daily limit for the requests from each subscription. They use the hashed subscription identifier from Section 7.</li><li>On the free plan, our food server sets a daily limit for the food searches and barcode lookups from each IP address. It keeps this count only in memory. It never writes the count to storage, and it loses the count when it restarts.</li><li>Our servers also set a limit for label submissions and purchase checks from each IP address. They keep the IP address in a daily counter.</li><li>We keep a list of the hashed subscription identifiers and Google account IDs that we blocked for abuse of the food database, with the reason.</li></ul>
 <h3>Server logs</h3>
 <p>Our hosting provider (Google Cloud) records data about each request to our servers. This data includes the IP address, the web address (which can include a barcode), the time, the response status, and the device or software type.</p>
 <p>Our servers also log the hashed subscription identifier or Google account ID when they refuse or limit a request, or get a label. They never log email addresses, search text, purchase tokens, or Google tokens.</p>
@@ -260,7 +262,7 @@ footer a:hover{color:var(--text)}
 
 <section class="sec" id="s14" aria-labelledby="s14-h">
 <h2 id="s14-h"><span class="n">14</span>How long we keep data</h2>
-<ul><li>Data on your phone: until you delete it in the app, use &quot;Delete data on this phone&quot;, or remove Fitnouriva.</li><li>Cached daily step and calorie totals: approximately 13 months. Then the app removes them automatically.</li><li>Shared labels that wait on your phone: a maximum of 30 days. Then the app removes them.</li><li>Your Drive backup: until you replace it or delete it.</li><li>Shared labels that wait for review: the photo, Android ID, Google account ID and email, and hashed subscription identifier.</li><li>Our server deletes these automatically 30 days after you share them. If a reviewer approves the label before then, we delete them immediately.</li><li>After approval, we keep only the nutrition facts. If a reviewer rejects the label, we delete these items 30 days after the rejection.</li><li>Google removes expired records in the background, usually less than one day after the end date.</li><li>Published nutrition facts: we keep them as part of the food database.</li><li>Daily request counters, which include the counters for each IP address: deleted automatically two days after we write them.</li><li>Block list records: until we remove the block.</li><li>Refund records (hashed purchase token): kept permanently, so that a refunded purchase can never open the app again.</li><li>Server request logs: 30 days (refer to Section 10).</li></ul>
+<ul><li>Data on your phone: until you delete it in the app, use &quot;Delete data on this phone&quot;, or remove Fitnouriva.</li><li>Cached daily step and calorie totals: approximately 13 months. Then the app removes them automatically.</li><li>Shared labels that wait on your phone: a maximum of 30 days. Then the app removes them.</li><li>Your Drive backup: until you replace it or delete it.</li><li>Shared labels that wait for review: the photo, Android ID, Google account ID and email, and hashed subscription identifier.</li><li>Our server deletes these automatically 30 days after you share them. If a reviewer approves the label before then, we delete them immediately.</li><li>After approval, we keep only the nutrition facts. If a reviewer rejects the label, we delete these items 30 days after the rejection.</li><li>Google removes expired records in the background, usually less than one day after the end date.</li><li>Published nutrition facts: we keep them as part of the food database.</li><li>Daily request counters, which include the counters for each IP address: deleted automatically two days after we write them.</li><li>Free plan counters for each IP address: not stored. The food server keeps them only in memory, and loses them when it restarts.</li><li>Block list records: until we remove the block.</li><li>Refund records (hashed purchase token): kept permanently, so that a refunded purchase can never open the app again.</li><li>Server request logs: 30 days (refer to Section 10).</li></ul>
 </section>
 
 <section class="sec" id="s15" aria-labelledby="s15-h">
@@ -286,10 +288,9 @@ footer a:hover{color:var(--text)}
 
 <section class="sec" id="s18" aria-labelledby="s18-h">
 <h2 id="s18-h"><span class="n">18</span>Children and teens</h2>
-<p>Fitnouriva is for persons who are 13 years old or older. It is not for children younger than 13. The app accepts only ages from 13 to 100.</p>
+<p>Fitnouriva is for adults who are 18 years old or older. It is not for persons younger than 18.</p>
 <p>If the age in a profile is less than 18, the app stops the adult calorie and macro targets.</p>
-<p>If you are younger than 18, or younger than the age where the law where you live lets you agree to this policy yourself, a parent or guardian must give you permission to use Fitnouriva.</p>
-<p>If you think that a child younger than 13 shared data with us, send an email to <a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a>. We will delete the data.</p>
+<p>If you think that a person younger than 18 shared data with us, send an email to <a href="mailto:support@fitnouriva.com">support@fitnouriva.com</a>. We will delete the data.</p>
 </section>
 
 <section class="sec" id="s19" aria-labelledby="s19-h">
@@ -301,7 +302,7 @@ footer a:hover{color:var(--text)}
 <section class="sec" id="s20" aria-labelledby="s20-h">
 <h2 id="s20-h"><span class="n">20</span>Security</h2>
 <p>The app encrypts all data that it sends, and it refuses connections that are not encrypted. Our database has no direct internet connection. It is available only through our servers.</p>
-<p>Each request that reads or adds to the food database must show an active subscription. Shared labels must also come from a verified Google account. The Android app sandbox and phone encryption protect the data on your phone.</p>
+<p>Each request that adds to the food database must show an active subscription and come from a verified Google account. Requests that only read the food database have a daily limit for each subscription or IP address. The Android app sandbox and phone encryption protect the data on your phone.</p>
 <p>No system is fully safe. As a result, we cannot guarantee full security. But we never send your data to locations other than the locations in this policy.</p>
 </section>
 
